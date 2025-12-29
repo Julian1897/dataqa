@@ -1,0 +1,26 @@
+[
+  {
+    "product_id": "P001",
+    "product_name": "智能手机 Pro",
+    "category": "电子产品",
+    "price": 4999.00,
+    "stock": 150,
+    "rating": 4.5
+  },
+  {
+    "product_id": "P002",
+    "product_name": "办公椅",
+    "category": "家居用品",
+    "price": 899.00,
+    "stock": 80,
+    "rating": 4.2
+  },
+  {
+    "product_id": "P003",
+    "product_name": "运动T恤",
+    "category": "服装",
+    "price": 129.00,
+    "stock": 200,
+    "rating": 4.0
+  }
+]

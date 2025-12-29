@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__filesystem__list_directory",
+      "Bash(tree:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(dir:*)",
+      "Bash(timeout 3 bash:*)",
+      "Bash(if exist .next rmdir /s /q .next)",
+      "Bash(tasklist:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(cmd //c \"taskkill /PID 22444 /F\")",
+      "Bash(cmd //c \"tasklist | findstr node.exe\")",
+      "Bash(cmd //c \"taskkill /F /IM node.exe\")",
+      "Bash(cmd /c \"taskkill /F /IM node.exe\")",
+      "Bash(cmd /c \"cd /d \"\"d:\\viber coding\\Claude Code\\dataqa\"\" && rmdir /s /q .next\")",
+      "Bash(cmd /c \"rmdir /s /q .next\")",
+      "Bash(cat:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git init:*)",
+      "Bash(git check-ignore:*)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)"
+    ]
+  }
+}
